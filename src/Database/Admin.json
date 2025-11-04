@@ -1,0 +1,26 @@
+{
+  "Admin": [
+    {
+      "id": "4160",
+      "username": "sg1608",
+      "email": "sg@gmail.com",
+      "password": "1234",
+      "c_password": "1234",
+      "phone": "5784624537",
+      "profile": "asdgfhyjtdydgrf",
+      "age": "23"
+    },
+    {
+      "id": "0e2c",
+      "username": "sg1608",
+      "email": "sg@gmail.com",
+      "password": "1234",
+      "c_password": "1234",
+      "phone": "5784624537",
+      "profile": "asdgfhyjtdydgrf",
+      "age": "23"
+    }
+  ],
+  "Users": [],
+  "Products": []
+}

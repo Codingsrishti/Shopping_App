@@ -1,0 +1,61 @@
+.update-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 25px 35px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  font-family: "Poppins", sans-serif;
+}
+
+.update-container h1 {
+  text-align: center;
+  color: #00695c;
+  margin-bottom: 25px;
+}
+
+.update-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.update-form label {
+  font-weight: 600;
+  color: #004d40;
+}
+
+.update-form input,
+.update-form select,
+.update-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.update-form input:focus,
+.update-form select:focus,
+.update-form textarea:focus {
+  border-color: #009688;
+  box-shadow: 0 0 4px rgba(0,150,136,0.3);
+}
+
+.update-form button {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #00796b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.update-form button:hover {
+  background-color: #004d40;
+}

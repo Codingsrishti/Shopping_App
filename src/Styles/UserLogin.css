@@ -1,0 +1,91 @@
+/* UserLogin.css */
+
+.user-login-page {
+  background: linear-gradient(135deg, #00b4d8, #0077b6);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Login Card */
+.user-login-card {
+  background-color: white;
+  padding: 40px 50px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  width: 360px;
+  transition: transform 0.3s ease;
+}
+
+.user-login-card:hover {
+  transform: scale(1.02);
+}
+
+/* Legend */
+.login-legend {
+  text-align: center;
+  color: #0077b6;
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Labels & Inputs */
+label {
+  display: block;
+  margin-top: 10px;
+  color: #333;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #0077b6;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  background-color: #0077b6;
+  color: white;
+  font-size: 16px;
+  padding: 10px 0;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #023e8a;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .user-login-card {
+    width: 85%;
+    padding: 30px;
+  }
+}

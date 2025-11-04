@@ -1,0 +1,92 @@
+/* Form container */
+form {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(to bottom right, #e0f7ff, #f0faff);
+  border: 1px solid #bde0fe;
+  border-radius: 15px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: transform 0.3s ease;
+}
+
+form:hover {
+  transform: scale(1.01);
+}
+
+h1 {
+  text-align: center;
+  color: #0077b6;
+  font-size: 30px;
+  margin-bottom: 25px;
+  font-family:'Times New Roman', Times, serif;
+  font-weight: bolder;
+}
+
+/* Labels */
+form label {
+  display: block;
+  margin-top: 18px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #023e8a;
+}
+
+/* Inputs & Textarea */
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #90e0ef;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #ffffff;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #0077b6;
+  box-shadow: 0 0 5px rgba(0, 119, 182, 0.3);
+  outline: none;
+}
+
+form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Submit Button */
+button {
+  margin-top: 100px;
+  width: 100%;
+  padding: 14px;
+  background-color: #0077b6;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #023e8a;
+  transform: translateY(-2px);
+  
+}
+
+/* Link styling if needed inside the form */
+form a {
+  display: block;
+  margin-top: 15px;
+  text-align: center;
+  color: #0077b6;
+  text-decoration: none;
+}
+
+form a:hover {
+  text-decoration: underline;
+}
